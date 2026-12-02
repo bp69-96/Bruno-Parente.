@@ -8,7 +8,12 @@ Estudante de Ciência da Computação na CESAR School, aprendendo a transformar 
 - 🥋 Fora das telas: jiu-jitsu, jogos e viagens com a família e os amigos
 
 ## 🛠️ Ferramentas
-[ícones: HTML · CSS · JavaScript · Python · Git · GitHub]
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=py,js,html" /><br>
+  <img src="https://skillicons.dev/icons?i=css,git" />
+</div>
+
 
 ## 🚀 Projetos
 | Portfólio   | Meu site pessoal feito com HTML, CSS e JavaScript · código |
