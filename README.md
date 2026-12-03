@@ -3,7 +3,7 @@ Estudante de Ciência da Computação na CESAR School, aprendendo a transformar 
 
 ## 🧑‍💻 Sobre mim
 - 🎓 Cursando Ciência da Computação na CESAR School (Recife – PE)
-- 🎮 Interessado em desenvolvimento de jogos e desenvolvimento web
+- 🤖 Interessado em automação com Inteligência Artificial e Engenharia de IA.
 - 🐍 Aprofundando meus estudos em Python e JavaScript
 - 🥋 Fora das telas: jiu-jitsu, jogos e viagens com a família e os amigos
 
