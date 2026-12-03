@@ -16,8 +16,11 @@ Estudante de Ciência da Computação na CESAR School, aprendendo a transformar 
 
 
 ## 🚀 Projetos
-| Portfólio   | Meu site pessoal feito com HTML, CSS e JavaScript · código |
-| Último Byte | Jogo narrativo do Projeto 1 da CESAR School, feito em equipe e publicado no itch.io |
+
+| Projeto | Descrição |
+| --- | --- |
+| [**Portfólio**](https://bp69-96.github.io/portfolio/) | Meu site pessoal feito com HTML, CSS e JavaScript · [código](https://github.com/bp69-96/portfolio) |
+| [**Último Byte**](https://jfcaminha.itch.io/ltimo-byte) | Jogo narrativo do Projeto 1 da CESAR School, feito em equipe e publicado no itch.io |
 
 ## 📫 Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/brunoparente-tech)
