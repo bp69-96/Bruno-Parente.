@@ -20,4 +20,6 @@ Estudante de Ciência da Computação na CESAR School, aprendendo a transformar 
 | Último Byte | Jogo narrativo do Projeto 1 da CESAR School, feito em equipe e publicado no itch.io |
 
 ## 📫 Contato
-[botões: LinkedIn · Portfólio · E-mail]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/brunoparente-tech)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0B1F44?style=for-the-badge&logo=githubpages&logoColor=white)](https://bp69-96.github.io/portfolio/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=bparente2007@gmail.com)
